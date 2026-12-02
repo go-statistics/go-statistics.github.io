@@ -2,7 +2,7 @@ module github.com/go-statistics/go-statistics.github.io/playground
 
 go 1.27.3
 
-require github.com/go-notebook/playground v0.24.0
+require github.com/go-notebook/playground v0.27.0
 
 require (
 	filippo.io/age v1.3.2 // indirect
@@ -70,7 +70,7 @@ require (
 	github.com/go-asn1-ber/asn1-ber v1.5.8 // indirect
 	github.com/go-augeas/augeas v0.0.0-20260830115849-a0db83a6594a // indirect
 	github.com/go-bignum/bigfloat v0.2.0 // indirect
-	github.com/go-blas/blas v0.4.0 // indirect
+	github.com/go-blas/blas v0.5.0 // indirect
 	github.com/go-commonmark/commonmark v0.1.0 // indirect
 	github.com/go-composites/array v0.0.0-20261015235938-f7161fa2d065 // indirect
 	github.com/go-composites/bag v0.0.0-20261017234052-8c0542744097 // indirect
@@ -83,7 +83,7 @@ require (
 	github.com/go-datetime/dates v0.2.0 // indirect
 	github.com/go-embedded-c/c v0.2.1 // indirect
 	github.com/go-embedded-fortran/fortran v0.31.0 // indirect
-	github.com/go-embedded-julia/julia v0.25.0 // indirect
+	github.com/go-embedded-julia/julia v0.28.0 // indirect
 	github.com/go-embedded-r/r v0.22.0 // indirect
 	github.com/go-embedded-r/tre v0.1.3 // indirect
 	github.com/go-embedded-ruby/ruby v0.8.5 // indirect
@@ -109,7 +109,7 @@ require (
 	github.com/go-mustache/mustache v0.1.0 // indirect
 	github.com/go-ndarray/ndarray v0.44.0 // indirect
 	github.com/go-nokogiri/nokogiri v0.1.0 // indirect
-	github.com/go-notebook/notebook v0.24.0 // indirect
+	github.com/go-notebook/notebook v0.27.0 // indirect
 	github.com/go-numerics/integrate v0.2.0 // indirect
 	github.com/go-numerics/optimize v0.6.0 // indirect
 	github.com/go-numerics/special v0.5.3 // indirect
@@ -318,13 +318,13 @@ require (
 	github.com/go-webauthn/webauthn v0.18.2 // indirect
 	github.com/go-webauthn/x v0.3.1 // indirect
 	github.com/go-widgets/mvvm v0.15.0 // indirect
-	github.com/go-widgets/painter v0.17.0 // indirect
+	github.com/go-widgets/painter v0.17.1 // indirect
 	github.com/go-widgets/textinput v0.1.1 // indirect
 	github.com/go-widgets/toolkit v0.375.0 // indirect
 	github.com/go-widgets/toolkit/rougelex v0.2.0 // indirect
 	github.com/go-widgets/tui v0.61.0 // indirect
 	github.com/go-widgets/vcs v0.1.0 // indirect
-	github.com/go-widgets/webcanvas v0.14.3 // indirect
+	github.com/go-widgets/webcanvas v0.17.1 // indirect
 	github.com/go-widgets/window v0.93.0 // indirect
 	github.com/go-xslt/xslt v0.1.0 // indirect
 	github.com/go-zookeeper/zk v1.0.4 // indirect
